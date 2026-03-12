@@ -1,0 +1,47 @@
+:root {
+	--color-odd: rgb(181, 181, 181);
+	--color-even: rgb(218, 218, 218);
+	--border-color: rgb(130, 130, 130);
+	--padding-th: 12px 24px;
+	--padding-td: 8px 16px;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body {
+	font-family: "Figtree", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 600;
+	font-style: normal;
+}
+.cars-info-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+.cars-info-table th {
+	background-color: black;
+	color: white;
+	padding: var(--padding-th);
+	text-align: center;
+}
+.cars-info-table td {
+	padding: var(--padding-td);
+}
+.cars-info-table th:not(:last-child),
+.cars-info-table td:not(:last-child) {
+	border-right: 1px solid var(--border-color);
+}
+tbody tr:nth-child(odd) {
+	background-color: var(--color-odd);
+}
+tbody tr:nth-child(even) {
+	background-color: var(--color-even);
+}
+
+@media screen and (max-width: 430px) {
+	.cars-info-table {
+		text-align: center;
+	}
+}
